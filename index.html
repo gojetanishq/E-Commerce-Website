@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="UrbanStore is a premium fashion storefront with curated shoes, apparel, and accessories."
+        />
+        <title>UrbanStore | Elevate Your Style</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Bebas+Neue&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <div class="site-shell">
+            <header class="hero" id="home">
+                <nav class="navbar">
+                    <a href="#home" class="logo" aria-label="UrbanStore home">
+                        <span class="logo-mark">U</span>
+                        <span class="logo-text">UrbanStore</span>
+                    </a>
+
+                    <button
+                        type="button"
+                        class="nav-toggle"
+                        id="navToggle"
+                        aria-label="Toggle navigation"
+                        aria-expanded="false"
+                    >
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+
+                    <div class="nav-panel" id="navPanel">
+                        <ul class="nav-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#products">Products</a></li>
+                            <li><a href="#categories">Categories</a></li>
+                            <li><a href="#footer">Contact</a></li>
+                        </ul>
+
+                        <div class="nav-actions">
+                            <label class="search-box" aria-label="Search the store">
+                                <span class="icon-search" aria-hidden="true"></span>
+                                <input
+                                    type="search"
+                                    id="navSearch"
+                                    placeholder="Search styles..."
+                                />
+                            </label>
+
+                            <button
+                                type="button"
+                                class="theme-toggle"
+                                id="themeToggle"
+                                aria-label="Toggle dark mode"
+                            >
+                                <span class="theme-track">
+                                    <span class="theme-thumb"></span>
+                                </span>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="icon-button cart-trigger"
+                                id="cartTrigger"
+                                aria-label="Open cart"
+                            >
+                                <span class="icon-cart" aria-hidden="true"></span>
+                                <span class="cart-counter" id="cartCount">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="hero-overlay"></div>
+                <div class="hero-content container">
+                    <div class="hero-copy reveal active">
+                        <p class="eyebrow">Nike-inspired premium essentials</p>
+                        <h1>Elevate Your Style</h1>
+                        <p class="hero-text">
+                            Discover statement footwear, sharp apparel, and refined
+                            accessories built for a fast-moving urban lifestyle.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#products" class="button button-primary"
+                                >Shop New Arrivals</a
+                            >
+                            <a href="#categories" class="button button-secondary"
+                                >Explore Categories</a
+                            >
+                        </div>
+                    </div>
+
+                    <div class="hero-card reveal active">
+                        <p class="hero-card-label">Season Spotlight</p>
+                        <h2>Street performance, luxury detail.</h2>
+                        <div class="hero-stats">
+                            <div>
+                                <strong>16+</strong>
+                                <span>Curated pieces</span>
+                            </div>
+                            <div>
+                                <strong>4.8</strong>
+                                <span>Average rating</span>
+                            </div>
+                            <div>
+                                <strong>Fast</strong>
+                                <span>Checkout flow</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main>
+                <section class="trust-strip">
+                    <div class="container trust-grid">
+                        <div>
+                            <span>Premium Fabrication</span>
+                            <p>Built with designer-level attention to finish and feel.</p>
+                        </div>
+                        <div>
+                            <span>Exclusive Drops</span>
+                            <p>Seasonal capsules inspired by modern sportswear culture.</p>
+                        </div>
+                        <div>
+                            <span>Responsive Shopping</span>
+                            <p>
+                                Fast browsing, persistent wishlists, and smooth cart updates.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="categories-section section" id="categories">
+                    <div class="container">
+                        <div class="section-heading reveal">
+                            <p class="eyebrow">Categories</p>
+                            <h2>Curated for every move.</h2>
+                            <p>
+                                Browse signature staples across footwear, elevated clothing, and
+                                sharp accessories.
+                            </p>
+                        </div>
+
+                        <div class="categories-grid">
+                            <article class="category-card reveal">
+                                <div class="category-image shoes-bg"></div>
+                                <div class="category-content">
+                                    <span>Shoes</span>
+                                    <h3>Performance silhouettes with premium street presence.</h3>
+                                    <a href="#products" data-category-link="Shoes">Shop Shoes</a>
+                                </div>
+                            </article>
+
+                            <article class="category-card reveal">
+                                <div class="category-image clothing-bg"></div>
+                                <div class="category-content">
+                                    <span>Clothing</span>
+                                    <h3>
+                                        Tailored layers and relaxed essentials for everyday motion.
+                                    </h3>
+                                    <a href="#products" data-category-link="Clothing"
+                                        >Shop Clothing</a
+                                    >
+                                </div>
+                            </article>
+
+                            <article class="category-card reveal">
+                                <div class="category-image accessories-bg"></div>
+                                <div class="category-content">
+                                    <span>Accessories</span>
+                                    <h3>
+                                        Functional finishing pieces with clean design language.
+                                    </h3>
+                                    <a href="#products" data-category-link="Accessories"
+                                        >Shop Accessories</a
+                                    >
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="products-section section" id="products">
+                    <div class="container">
+                        <div class="section-heading reveal">
+                            <p class="eyebrow">Products</p>
+                            <h2>New season essentials.</h2>
+                            <p>
+                                Shop a premium selection of fashion-forward pieces with sharp
+                                pricing and seamless interactions.
+                            </p>
+                        </div>
+
+                        <div class="filters reveal">
+                            <div class="filter-group filter-search">
+                                <label for="productSearch">Search products</label>
+                                <input
+                                    type="search"
+                                    id="productSearch"
+                                    placeholder="Search by name or category"
+                                />
+                            </div>
+
+                            <div class="filter-group">
+                                <label for="categoryFilter">Category</label>
+                                <select id="categoryFilter">
+                                    <option value="All">All Categories</option>
+                                    <option value="Shoes">Shoes</option>
+                                    <option value="Clothing">Clothing</option>
+                                    <option value="Accessories">Accessories</option>
+                                </select>
+                            </div>
+
+                            <div class="filter-group">
+                                <label for="sortFilter">Sort by</label>
+                                <select id="sortFilter">
+                                    <option value="newest">Newest</option>
+                                    <option value="price-low">Price Low to High</option>
+                                    <option value="price-high">Price High to Low</option>
+                                    <option value="rating">Rating</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="results-meta">
+                            <p id="resultsCount">Showing 16 products</p>
+                        </div>
+
+                        <div class="products-grid" id="productsGrid"></div>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+                <div class="cart-overlay" id="cartOverlay"></div>
+                <div class="cart-panel">
+                    <div class="cart-header">
+                        <div>
+                            <p class="eyebrow">Your Cart</p>
+                            <h2>Shopping Bag</h2>
+                        </div>
+                        <button
+                            type="button"
+                            class="icon-button close-cart"
+                            id="closeCart"
+                            aria-label="Close cart"
+                        >
+                            <span class="close-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="cart-body" id="cartItems"></div>
+
+                    <div class="cart-footer">
+                        <div class="cart-summary">
+                            <div>
+                                <span>Subtotal</span>
+                                <strong id="cartSubtotal">$0.00</strong>
+                            </div>
+                            <div>
+                                <span>Total</span>
+                                <strong id="cartTotal">$0.00</strong>
+                            </div>
+                        </div>
+
+                        <div class="cart-actions">
+                            <button type="button" class="button button-secondary" id="emptyCart">
+                                Empty Cart
+                            </button>
+                            <button type="button" class="button button-primary" id="checkoutButton">
+                                Checkout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <footer class="footer section" id="footer">
+                <div class="container footer-grid">
+                    <div class="footer-brand reveal">
+                        <a href="#home" class="logo footer-logo">
+                            <span class="logo-mark">U</span>
+                            <span class="logo-text">UrbanStore</span>
+                        </a>
+                        <p>
+                            UrbanStore delivers premium fashion experiences through elevated
+                            design, fast interactions, and curated product drops inspired by
+                            modern performance culture.
+                        </p>
+                    </div>
+
+                    <div class="footer-links reveal">
+                        <h3>Quick Links</h3>
+                        <a href="#home">Home</a>
+                        <a href="#products">Products</a>
+                        <a href="#categories">Categories</a>
+                        <a href="#footer">Contact</a>
+                    </div>
+
+                    <div class="footer-links reveal">
+                        <h3>Contact</h3>
+                        <a href="mailto:hello@urbanstore.com">hello@urbanstore.com</a>
+                        <a href="tel:+10001234567">+1 (000) 123-4567</a>
+                        <a href="#home">New York, USA</a>
+                    </div>
+
+                    <div class="footer-social reveal">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="X">X</a>
+                            <a href="#" aria-label="Pinterest">PI</a>
+                            <a href="#" aria-label="YouTube">YT</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="container footer-bottom">
+                    <p>&copy; 2026 UrbanStore. All rights reserved.</p>
+                </div>
+            </footer>
+        </div>
+
+        <div
+            class="toast-container"
+            id="toastContainer"
+            aria-live="polite"
+            aria-atomic="true"
+        ></div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
